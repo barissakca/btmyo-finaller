@@ -120,8 +120,11 @@ export function HomePage() {
                 Etik(Tültiyeninyo) Testi
                 <ArrowUpRight className="h-4 w-4" />
               </Link>
-              <a
-                href="#sinav-takvimi"
+              <button
+                type="button"
+                onClick={() =>
+                  document.getElementById('sinav-takvimi')?.scrollIntoView({ behavior: 'smooth' })
+                }
                 className="font-mono-tech inline-flex items-center gap-1.5 rounded-lg border px-3.5 py-2.5 text-xs font-medium transition-colors"
                 style={{
                   backgroundColor: 'transparent',
@@ -131,7 +134,7 @@ export function HomePage() {
               >
                 Sınav Takvimi
                 <ArrowDown className="h-3.5 w-3.5" />
-              </a>
+              </button>
             </div>
           </div>
 

@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom'
+import { HashRouter, Route, Routes, useLocation } from 'react-router-dom'
 import { ThemeProvider } from './context/ThemeContext'
 import { CursorBubble } from './components/CursorBubble'
 import { Navbar } from './components/Navbar'
@@ -38,7 +38,7 @@ function Footer() {
 export default function App() {
   return (
     <ThemeProvider>
-      <BrowserRouter>
+      <HashRouter>
         <ScrollToTop />
         <CursorBubble />
         <div className="blueprint-grid flex min-h-screen flex-col">
@@ -52,7 +52,7 @@ export default function App() {
           </main>
           <Footer />
         </div>
-      </BrowserRouter>
+      </HashRouter>
     </ThemeProvider>
   )
 }
